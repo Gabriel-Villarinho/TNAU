@@ -1,2 +1,7 @@
 # TNAU
-Repositório dedicado ao jogo feito para a mostra cultural da ETEC Prof. Basilides de Godoy
+## feito por Gabriel Lima, Gustavo Rezende, Giovanna Cristina e Murilo Rangel
+
+## Link para o Projeto
+<p>blabla</p>
+
+## Vídeo do jogo
